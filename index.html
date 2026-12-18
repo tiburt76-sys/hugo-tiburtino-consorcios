@@ -1,1 +1,307 @@
 <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hugo Tiburtino | Consultoria em Consórcios</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #22c55e;
+      --accent-hover: #16a34a;
+      --accent-2: #38bdf8;
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 20px 16px 48px;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: linear-gradient(145deg, #1e293b, #0f172a);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 22px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn {
+      display: block;
+      text-decoration: none;
+      padding: 14px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-align: center;
+      transition: 0.2s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-whatsapp {
+      background: var(--accent);
+      color: #052e16;
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-insta {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-insta:hover {
+      border-color: var(--accent-2);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin-bottom: 12px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 560px) {
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .btn-group {
+        flex-direction: row;
+        justify-content: center;
+      }
+      .btn {
+        min-width: 210px;
+      }
+    }
+
+    .item {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .item strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--accent-2);
+    }
+
+    .item p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    label {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 12px 0 6px;
+    }
+
+    select, input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 1rem;
+    }
+
+    .resultado {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 12px;
+      background: rgba(34, 197, 94, 0.1);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+    }
+
+    .resultado p {
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="badge">Embracon • Consórcio Nacional Volkswagen</div>
+      <h1>Hugo Tiburtino</h1>
+      <p class="subtitle">
+        Consultoria planejada em consórcios para conquistar seu carro, imóvel ou projeto de construção com clareza e acompanhamento próximo.
+      </p>
+      <div class="btn-group">
+        <a
+          class="btn btn-whatsapp"
+          href="https://wa.me/5511910033204?text=Ol%C3%A1%20Hugo%2C%20vim%20pelo%20seu%20site%20e%20quero%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Falar no WhatsApp
+        </a>
+        <a
+          class="btn btn-insta"
+          href="https://instagram.com/hugo_tiburtino_"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram @hugo_tiburtino_
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Como posso ajudar você</h2>
+      <div class="grid-3">
+        <div class="item">
+          <strong>Veículos</strong>
+          <p>Planejamento para troca ou conquista do seu carro com parcelas organizadas.</p>
+        </div>
+        <div class="item">
+          <strong>Imóveis</strong>
+          <p>Estratégia para casa, apartamento, terreno ou investimento patrimonial.</p>
+        </div>
+        <div class="item">
+          <strong>Construção</strong>
+          <p>Crédito planejado para tirar sua obra ou reforma do papel.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Simulação inicial rápida</h2>
+      <p class="subtitle" style="font-size: 0.9rem; margin-bottom: 6px;">
+        Estimativa orientativa para você ter uma base antes de falarmos no WhatsApp.
+      </p>
+
+      <label for="categoria">Modalidade</label>
+      <select id="categoria" onchange="calcular()">
+        <option value="veiculo">Veículo</option>
+        <option value="imovel">Imóvel / Construção</option>
+      </select>
+
+      <label for="credito">Valor da carta de crédito (R$)</label>
+      <input id="credito" type="number" value="80000" min="10000" step="5000" oninput="calcular()" />
+
+      <label for="prazo">Prazo estimado (meses)</label>
+      <input id="prazo" type="number" value="72" min="12" max="200" step="6" oninput="calcular()" />
+
+      <div class="resultado" id="resultado"></div>
+    </section>
+
+    <footer>
+      Hugo Tiburtino • Consultoria em Consórcios • @hugo_tiburtino_
+    </footer>
+  </div>
+
+  <script>
+    function formatarMoeda(valor) {
+      return valor.toLocaleString("pt-BR", {
+        style: "currency",
+        currency: "BRL"
+      });
+    }
+
+    function calcular() {
+      const categoria = document.getElementById("categoria").value;
+      const credito = Math.max(1000, Number(document.getElementById("credito").value) || 0);
+      const prazo = Math.max(1, Number(document.getElementById("prazo").value) || 1);
+
+      const taxaAdmEstimada = categoria === "veiculo" ? 0.16 : 0.20;
+      const totalEstimado = credito * (1 + taxaAdmEstimada);
+      const parcelaEstimada = totalEstimado / prazo;
+
+      const textoMsg = encodeURIComponent(
+        `Olá Hugo, simulei no site uma carta de ${formatarMoeda(credito)} em ${prazo} meses (${categoria === "veiculo" ? "Veículo" : "Imóvel / Construção"}). Podemos conversar?`
+      );
+
+      document.getElementById("resultado").innerHTML = `
+        <p><strong>Parcela média estimada:</strong> ${formatarMoeda(parcelaEstimada)} / mês</p>
+        <p><strong>Crédito selecionado:</strong> ${formatarMoeda(credito)} em ${prazo} meses</p>
+        <a
+          class="btn btn-whatsapp"
+          style="margin-top: 10px;"
+          href="https://wa.me/5511910033204?text=${textoMsg}"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Receber simulação oficial no WhatsApp
+        </a>
+      `;
+    }
+
+    calcular();
+  </script>
+</body>
+</html>
