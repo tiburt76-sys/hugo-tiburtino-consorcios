@@ -6,8 +6,9 @@
   <title>Hugo Tiburtino | Consultoria em Consórcios</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
+      --bg: #0b1120;
+      --card: #111827;
+      --card-2: #1e293b;
       --text: #f8fafc;
       --muted: #cbd5e1;
       --accent: #22c55e;
@@ -26,30 +27,30 @@
     body {
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
-      padding: 20px 16px 48px;
+      line-height: 1.6;
+      padding: 20px 16px 56px;
     }
 
     .container {
-      max-width: 680px;
+      max-width: 760px;
       margin: 0 auto;
     }
 
     .hero {
       background: linear-gradient(145deg, #1e293b, #0f172a);
       border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 28px 22px;
+      border-radius: 22px;
+      padding: 32px 22px;
       text-align: center;
       margin-bottom: 20px;
     }
 
     .badge {
       display: inline-block;
-      background: rgba(56, 189, 248, 0.15);
+      background: rgba(56, 189, 248, 0.14);
       color: var(--accent-2);
       border: 1px solid rgba(56, 189, 248, 0.35);
-      padding: 6px 12px;
+      padding: 6px 14px;
       border-radius: 999px;
       font-size: 0.8rem;
       font-weight: 600;
@@ -57,14 +58,18 @@
     }
 
     h1 {
-      font-size: 1.75rem;
+      font-size: 2rem;
       margin-bottom: 10px;
+      letter-spacing: -0.02em;
     }
 
     .subtitle {
       color: var(--muted);
       font-size: 1rem;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
+      max-width: 580px;
+      margin-left: auto;
+      margin-right: auto;
     }
 
     .btn-group {
@@ -74,9 +79,9 @@
     }
 
     .btn {
-      display: block;
+      display: inline-block;
       text-decoration: none;
-      padding: 14px 18px;
+      padding: 14px 20px;
       border-radius: 12px;
       font-weight: 700;
       font-size: 1rem;
@@ -105,17 +110,57 @@
       border-color: var(--accent-2);
     }
 
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .stat-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 14px;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--accent);
+      display: block;
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 2px;
+      display: block;
+    }
+
     .card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 22px;
-      margin-bottom: 18px;
+      border-radius: 20px;
+      padding: 24px 20px;
+      margin-bottom: 20px;
     }
 
     h2 {
-      font-size: 1.2rem;
+      font-size: 1.3rem;
       margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    .text-body {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-bottom: 12px;
+    }
+
+    .text-body:last-child {
+      margin-bottom: 0;
     }
 
     .grid-3 {
@@ -124,30 +169,18 @@
       gap: 12px;
     }
 
-    @media (min-width: 560px) {
-      .grid-3 {
-        grid-template-columns: repeat(3, 1fr);
-      }
-      .btn-group {
-        flex-direction: row;
-        justify-content: center;
-      }
-      .btn {
-        min-width: 210px;
-      }
-    }
-
     .item {
-      background: rgba(15, 23, 42, 0.55);
+      background: var(--card-2);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 14px;
+      padding: 16px;
     }
 
     .item strong {
       display: block;
-      margin-bottom: 4px;
+      margin-bottom: 6px;
       color: var(--accent-2);
+      font-size: 1rem;
     }
 
     .item p {
@@ -155,11 +188,52 @@
       color: var(--muted);
     }
 
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .step {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .step-num {
+      min-width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--accent-2);
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+    }
+
+    .step strong {
+      display: block;
+      font-size: 0.96rem;
+      margin-bottom: 2px;
+    }
+
+    .step p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
     label {
       display: block;
       font-size: 0.9rem;
       color: var(--muted);
-      margin: 12px 0 6px;
+      margin: 14px 0 6px;
     }
 
     select, input {
@@ -173,9 +247,9 @@
     }
 
     .resultado {
-      margin-top: 16px;
-      padding: 16px;
-      border-radius: 12px;
+      margin-top: 18px;
+      padding: 18px;
+      border-radius: 14px;
       background: rgba(34, 197, 94, 0.1);
       border: 1px solid rgba(34, 197, 94, 0.35);
     }
@@ -185,26 +259,70 @@
       font-size: 0.95rem;
     }
 
+    details {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+
+    summary {
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    details p {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .cta-final {
+      text-align: center;
+      background: linear-gradient(145deg, #1e293b, #0f172a);
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       margin-top: 24px;
+    }
+
+    @media (min-width: 600px) {
+      .stats {
+        grid-template-columns: repeat(4, 1fr);
+      }
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .btn-group {
+        flex-direction: row;
+        justify-content: center;
+      }
+      .btn {
+        min-width: 220px;
+      }
     }
   </style>
 </head>
 <body>
   <div class="container">
+
+    <!-- Topo / Hero -->
     <section class="hero">
       <div class="badge">Embracon • Consórcio Nacional Volkswagen</div>
       <h1>Hugo Tiburtino</h1>
       <p class="subtitle">
-        Consultoria planejada em consórcios para conquistar seu carro, imóvel ou projeto de construção com clareza e acompanhamento próximo.
+        Especialista em planejamento patrimonial por meio de consórcios. Mais de 5 anos ajudando famílias e empresários a conquistar carro, imóvel e obra sem juros abusivos.
       </p>
       <div class="btn-group">
         <a
           class="btn btn-whatsapp"
-          href="https://wa.me/5511910033204?text=Ol%C3%A1%20Hugo%2C%20vim%20pelo%20seu%20site%20e%20quero%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio."
+          href="https://wa.me/5511910033204?text=Ol%C3%A1%20Hugo%2C%20vim%20pelo%20seu%20site%20e%20quero%20uma%20consultoria%20de%20cons%C3%B3rcio."
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -221,47 +339,154 @@
       </div>
     </section>
 
+    <!-- Números de Autoridade -->
+    <section class="stats">
+      <div class="stat-box">
+        <span class="stat-number">+R$ 10M</span>
+        <span class="stat-label">em créditos vendidos</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-number">5 anos</span>
+        <span class="stat-label">de experiência</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-number">0%</span>
+        <span class="stat-label">de juros bancários</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-number">100%</span>
+        <span class="stat-label">atendimento consultivo</span>
+      </div>
+    </section>
+
+    <!-- Minha História -->
+    <section class="card">
+      <h2>Minha História</h2>
+      <p class="text-body">
+        Tudo começou há 5 anos, quando eu vi de perto como muitas pessoas trabalham duro o mês inteiro, mas acabam pagando o dobro do valor de um carro ou de uma casa por causa dos juros altos do financiamento tradicional.
+      </p>
+      <p class="text-body">
+        Eu queria mudar essa realidade e mostrar que existe um caminho mais inteligente e acessível. Comecei estudando cada regra do sistema de consórcios, atendendo cliente por cliente, desenhando estratégias de lance e acompanhando cada contemplação de perto — da primeira parcela até a chave na mão.
+      </p>
+      <p class="text-body">
+        Hoje, depois de mais de <strong>R$ 10 milhões em cartas de crédito comercializadas</strong> pela Embracon e pelo Consórcio Nacional Volkswagen, meu propósito continua o mesmo: oferecer uma consultoria honesta, direta e sem promessas milagrosas, para você construir seu patrimônio com paz no bolso.
+      </p>
+    </section>
+
+    <!-- O que é Consórcio (Explicação Simples) -->
+    <section class="card">
+      <h2>O que é consórcio? (Explicado de forma simples)</h2>
+      <p class="text-body">
+        Pense no consórcio como uma <strong>compra em grupo planejada</strong>. Várias pessoas que têm o mesmo objetivo (comprar um carro, uma casa ou construir) se reúnem em um grupo administrado por uma empresa autorizada pelo Banco Central.
+      </p>
+      <p class="text-body">
+        Todo mês, cada pessoa paga uma parcela e esse dinheiro forma um caixa comum. Com esse caixa, o grupo entrega <strong>cartas de crédito</strong> (o dinheiro à vista) para os participantes contemplados através de sorteio ou lance.
+      </p>
+
+      <div class="step-list">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div>
+            <strong>Você escolhe o valor que precisa</strong>
+            <p>Definimos juntos a carta de crédito ideal e uma parcela que cabe no seu orçamento sem apertar.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div>
+            <strong>Participa das assembleias todo mês</strong>
+            <p>Você concorre por sorteio ou pode oferecer um lance (antecipar parcelas) para acelerar a contemplação.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div>
+            <strong>Compra com poder de à vista</strong>
+            <p>Quando contemplado, você recebe o crédito para comprar o bem com desconto e liberdade de escolha.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modalidades -->
     <section class="card">
       <h2>Como posso ajudar você</h2>
       <div class="grid-3">
         <div class="item">
           <strong>Veículos</strong>
-          <p>Planejamento para troca ou conquista do seu carro com parcelas organizadas.</p>
+          <p>Troca ou compra do seu carro zero km ou seminovo, com parcelas planejadas e opção de usar lance embutido.</p>
         </div>
         <div class="item">
           <strong>Imóveis</strong>
-          <p>Estratégia para casa, apartamento, terreno ou investimento patrimonial.</p>
+          <p>Compra de casa, apartamento, terreno ou quitação de financiamento bancário com economia de juros.</p>
         </div>
         <div class="item">
           <strong>Construção</strong>
-          <p>Crédito planejado para tirar sua obra ou reforma do papel.</p>
+          <p>Crédito para tirar sua obra, ampliação ou reforma do papel sem descapitalizar sua reserva financeira.</p>
         </div>
       </div>
     </section>
 
+    <!-- Simulador -->
     <section class="card">
       <h2>Simulação inicial rápida</h2>
-      <p class="subtitle" style="font-size: 0.9rem; margin-bottom: 6px;">
-        Estimativa orientativa para você ter uma base antes de falarmos no WhatsApp.
+      <p class="text-body" style="font-size: 0.9rem;">
+        Faça uma estimativa rápida para ter uma base antes de montarmos sua estratégia oficial no WhatsApp.
       </p>
 
-      <label for="categoria">Modalidade</label>
+      <label for="categoria">O que você deseja conquistar?</label>
       <select id="categoria" onchange="calcular()">
-        <option value="veiculo">Veículo</option>
-        <option value="imovel">Imóvel / Construção</option>
+        <option value="veiculo">Veículo (Carro / Moto)</option>
+        <option value="imovel">Imóvel / Terreno / Construção</option>
       </select>
 
       <label for="credito">Valor da carta de crédito (R$)</label>
-      <input id="credito" type="number" value="80000" min="10000" step="5000" oninput="calcular()" />
+      <input id="credito" type="number" value="80000" min="15000" step="5000" oninput="calcular()" />
 
       <label for="prazo">Prazo estimado (meses)</label>
-      <input id="prazo" type="number" value="72" min="12" max="200" step="6" oninput="calcular()" />
+      <input id="prazo" type="number" value="72" min="12" max="220" step="6" oninput="calcular()" />
 
       <div class="resultado" id="resultado"></div>
     </section>
 
+    <!-- Perguntas Frequentes -->
+    <section class="card">
+      <h2>Perguntas Frequentes</h2>
+
+      <details>
+        <summary>Consórcio tem juros?</summary>
+        <p>Não. No consórcio não existem juros bancários compostos como no financiamento. Você paga apenas uma taxa de administração diluída ao longo do prazo, o que costuma gerar uma economia muito grande no valor final.</p>
+      </details>
+
+      <details>
+        <summary>Preciso ter dinheiro guardado para dar lance?</summary>
+        <p>Não necessariamente. Muitos grupos permitem o uso do <strong>lance embutido</strong> (parte da própria carta de crédito) ou até mesmo o uso do FGTS em planos de imóveis, além da possibilidade de ser contemplado por sorteio.</p>
+      </details>
+
+      <details>
+        <summary>Posso escolher qualquer carro ou imóvel quando for contemplado?</summary>
+        <p>Sim. Após a contemplação e aprovação cadastral, você tem poder de compra à vista para escolher o bem que desejar dentro das regras do plano (carro novo ou seminovo, casa, apartamento, terreno ou construção).</p>
+      </details>
+    </section>
+
+    <!-- Chamada Final -->
+    <section class="card cta-final">
+      <h2>Pronto para planejar sua próxima conquista?</h2>
+      <p class="subtitle" style="margin-bottom: 18px;">
+        Me chame no WhatsApp para montarmos uma simulação personalizada para o seu objetivo e o seu bolso.
+      </p>
+      <a
+        class="btn btn-whatsapp"
+        href="https://wa.me/5511910033204?text=Ol%C3%A1%20Hugo%2C%20li%20sua%20p%C3%A1gina%20e%20quero%20montar%20um%20planejamento%20de%20cons%C3%B3rcio."
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Chamar Hugo no WhatsApp
+      </a>
+    </section>
+
     <footer>
-      Hugo Tiburtino • Consultoria em Consórcios • @hugo_tiburtino_
+      Hugo Tiburtino • Consultoria em Consórcios • +55 11 91003-3204 • @hugo_tiburtino_
     </footer>
   </div>
 
@@ -282,16 +507,18 @@
       const totalEstimado = credito * (1 + taxaAdmEstimada);
       const parcelaEstimada = totalEstimado / prazo;
 
+      const nomeCategoria = categoria === "veiculo" ? "Veículo" : "Imóvel / Construção";
       const textoMsg = encodeURIComponent(
-        `Olá Hugo, simulei no site uma carta de ${formatarMoeda(credito)} em ${prazo} meses (${categoria === "veiculo" ? "Veículo" : "Imóvel / Construção"}). Podemos conversar?`
+        `Olá Hugo, simulei no site uma carta de ${formatarMoeda(credito)} em ${prazo} meses (${nomeCategoria}). Podemos montar uma estratégia oficial?`
       );
 
       document.getElementById("resultado").innerHTML = `
         <p><strong>Parcela média estimada:</strong> ${formatarMoeda(parcelaEstimada)} / mês</p>
         <p><strong>Crédito selecionado:</strong> ${formatarMoeda(credito)} em ${prazo} meses</p>
+        <p style="font-size: 0.82rem; color: var(--muted);">*Valores aproximados com base em taxa administrativa média. O valor exato varia conforme o grupo e plano escolhido.</p>
         <a
           class="btn btn-whatsapp"
-          style="margin-top: 10px;"
+          style="margin-top: 10px; width: 100%;"
           href="https://wa.me/5511910033204?text=${textoMsg}"
           target="_blank"
           rel="noopener noreferrer"
