@@ -60,7 +60,7 @@
     <button type="button" id="ht-splash-som-btn" onclick="ativarSomSplashHT()" style="position:absolute;top:18px;left:18px;z-index:2;padding:8px 14px;border-radius:999px;background:#0B192C;border:1px solid #C8A951;color:#E5C158;font-weight:700;font-size:13px;cursor:pointer;">Ativar som</button>
     <button type="button" onclick="fecharSplashHT()" style="position:absolute;top:18px;right:18px;z-index:2;padding:8px 14px;border-radius:999px;background:#0B192C;border:1px solid #C8A951;color:#E5C158;font-weight:700;font-size:13px;cursor:pointer;">Pular</button>
     <video id="ht-logo-video" autoplay muted playsinline preload="metadata" style="max-width:100%;max-height:100%;object-fit:contain;">
-      <source src="./logo-ht.mp4" type="video/mp4" />
+      <source src="./authenticated_video_40bcd94115453606b3fddc3444971d60575cc6ca9d0785cf5eee0eb71e04c2c9.mp4" type="video/mp4" />
     </video>
   </div>
   <header class="sticky top-0 z-50 bg-[#060D17]/90 backdrop-blur-md border-b border-[#C8A951]/25">
@@ -282,5 +282,3 @@
     function initScrollReveal() { const els = document.querySelectorAll('.reveal'); if (!('IntersectionObserver' in window)) { els.forEach((el) => el.classList.add('visible')); return; } const obs = new IntersectionObserver((entries) => { entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } }); }, { threshold: 0.1 }); els.forEach((el) => obs.observe(el)); }
     window.onload = function () { initHeroCanvas(); initVideos(); selectSimTab('carro'); initScrollReveal(); };
   </script>
-</body>
-</html>
