@@ -758,12 +758,12 @@
       <div class="hero-card">
         <div class="video-box">
           <video controls playsinline preload="metadata" onerror="this.style.display='none'">
-            <source src="video-apresentacao.mp4" type="video/mp4" />
+            <source src="1f453f2664ff45c7bf137d072d7287c6.mov" type="video/quicktime" />
           </video>
           <div class="video-fallback">
             <div class="play-dot">▶</div>
             <strong style="color: #fff; font-size: 0.92rem;">Vídeo de Apresentação HT</strong>
-            <span style="color: #94A3B8; font-size: 0.78rem; margin-top: 4px;">Envie <code>video-apresentacao.mp4</code> na pasta do site</span>
+            <span style="color: #94A3B8; font-size: 0.78rem; margin-top: 4px;">Arquivo: <code>1f453f2664ff45c7bf137d072d7287c6.mov</code></span>
           </div>
         </div>
         <div class="stats-grid">
@@ -920,12 +920,12 @@
       <div class="video-stage-card">
         <div class="video-stage-player">
           <video id="gallery-video" controls playsinline preload="metadata" onerror="document.getElementById('gallery-fallback').style.display='flex'; this.style.display='none'">
-            <source id="gallery-source" src="video-apresentacao.mp4" type="video/mp4" />
+            <source id="gallery-source" src="1f453f2664ff45c7bf137d072d7287c6.mov" type="video/quicktime" />
           </video>
           <div id="gallery-fallback" style="display:none; position:absolute; inset:0; flex-direction:column; align-items:center; justify-content:center; padding:20px; text-align:center; background:radial-gradient(circle, rgba(200,169,81,0.14), rgba(6,13,23,0.94));">
             <div style="width:46px; height:46px; border-radius:50%; border:1.5px solid #C8A951; display:flex; align-items:center; justify-content:center; color:#C8A951; margin-bottom:10px;">▶</div>
             <strong style="color:#fff; font-size:0.95rem;">Arquivo ainda não enviado</strong>
-            <span id="fallback-hint" style="color:#94A3B8; font-size:0.8rem; margin-top:4px;">Envie <code>video-apresentacao.mp4</code> na pasta principal do GitHub</span>
+            <span id="fallback-hint" style="color:#94A3B8; font-size:0.8rem; margin-top:4px;">Arquivo: <code>1f453f2664ff45c7bf137d072d7287c6.mov</code></span>
           </div>
         </div>
 
@@ -1170,22 +1170,26 @@
     // Galeria de Vídeos com Abas
     const videosData = {
       apresentacao: {
-        src: 'video-apresentacao.mp4',
+        src: '1f453f2664ff45c7bf137d072d7287c6.mov',
+        type: 'video/quicktime',
         title: 'Apresentação HT (15s)',
         desc: 'Um resumo direto de como planejamos prazo, parcela e estratégia de contemplação sem juros de financiamento.'
       },
       trabalho: {
-        src: 'video-trabalho.mp4',
+        src: '630aca0c-c180-434a-baa3-1376271d23bb.mov',
+        type: 'video/quicktime',
         title: 'Como funciona o meu trabalho',
         desc: 'Explicação olho no olho sobre o atendimento consultivo e como escolhemos o melhor grupo para o seu bolso.'
       },
       bonequinho: {
-        src: 'video-bonequinho.mp4',
+        src: 'authenticated_video_40bcd94115453606b3fddc3444971d60575cc6ca9d0785cf5eee0eb71e04c2c9.mp4',
+        type: 'video/mp4',
         title: 'Dica animada',
         desc: 'Conteúdo rápido e direto na língua do povo para entender o consórcio sem complicação.'
       },
       logo: {
-        src: 'video-logo.mp4',
+        src: 'authenticated_video_40bcd94115453606b3fddc3444971d60575cc6ca9d0785cf5eee0eb71e04c2c9.mp4',
+        type: 'video/mp4',
         title: 'Marca HT — Assessoria Patrimonial',
         desc: 'Identidade visual oficial representando Embracon e Consórcio Nacional Volkswagen (CNVW).'
       }
@@ -1204,10 +1208,11 @@
 
       document.getElementById('video-title').textContent = data.title;
       document.getElementById('video-desc').textContent = data.desc;
-      document.getElementById('fallback-hint').innerHTML = `Envie <code>${data.src}</code> na pasta principal do GitHub`;
+      document.getElementById('fallback-hint').innerHTML = `Arquivo: <code>${data.src}</code>`;
 
       fallbackEl.style.display = 'none';
       videoEl.style.display = 'block';
+      sourceEl.type = data.type;
       sourceEl.src = data.src;
       videoEl.load();
     }
@@ -1217,3 +1222,4 @@
   </script>
 </body>
 </html>
+
