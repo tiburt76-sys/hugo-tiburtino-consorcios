@@ -3,1223 +3,236 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HT — Hugo Tiburtino | Assessoria Patrimonial &amp; Consórcios</title>
-  <meta name="description" content="Planejamento patrimonial e consórcios de carros, veículos pesados, imóveis e construção. Representando Embracon e Consórcio Nacional Volkswagen (CNVW)." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <title>HT — Hugo Tiburtino Assessoria Patrimonial &amp; Consórcios</title>
   <style>
     :root {
-      --navy-deep: #060D17;
-      --navy-dark: #0B192C;
-      --navy-mid: #112240;
-      --navy-card: #0F2038;
-      --gold: #C8A951;
-      --gold-light: #E6CA78;
-      --gold-soft: rgba(200, 169, 81, 0.14);
-      --white: #FFFFFF;
-      --text-main: #E2E8F0;
-      --text-muted: #94A3B8;
-      --border: rgba(200, 169, 81, 0.25);
-      --whatsapp: #25D366;
-      --radius: 16px;
+      --navy: #0b1f3a;
+      --navy-dark: #071426;
+      --gold: #c8a24a;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #16202a;
+      --muted: #5a6775;
+      --border: #dfe5ec;
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
     body {
-      font-family: 'Inter', sans-serif;
-      color: var(--text-main);
-      background: var(--navy-deep);
-      line-height: 1.6;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
     }
-
-    .container {
-      width: 100%;
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* Header */
     header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(6, 13, 23, 0.92);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-wrap {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 76px;
-      gap: 16px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      color: var(--white);
-    }
-    .monogram {
-      width: 44px;
-      height: 44px;
-      border-radius: 11px;
-      border: 1.6px solid var(--gold);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Playfair Display', serif;
-      font-weight: 700;
-      font-size: 1.25rem;
-      color: var(--gold);
-      background: var(--gold-soft);
-      box-shadow: 0 0 18px rgba(200, 169, 81, 0.2);
-    }
-    .brand-text strong {
-      display: block;
-      font-size: 0.98rem;
-      letter-spacing: 0.4px;
-      line-height: 1.2;
-    }
-    .brand-text span {
-      display: block;
-      font-size: 0.68rem;
-      color: var(--gold-light);
-      letter-spacing: 0.9px;
-      text-transform: uppercase;
-    }
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-    }
-    nav a {
-      color: #CBD5E1;
-      text-decoration: none;
-      font-size: 0.88rem;
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-    nav a:hover { color: var(--gold); }
-    .btn-nav {
-      background: var(--gold);
-      color: var(--navy-deep) !important;
-      padding: 10px 16px;
-      border-radius: 9px;
-      font-weight: 700 !important;
-      font-size: 0.84rem !important;
-      transition: transform 0.2s, background 0.2s;
-    }
-    .btn-nav:hover {
-      background: var(--gold-light);
-      transform: translateY(-1px);
-    }
-
-    /* Hero com Canvas animado */
-    .hero {
-      position: relative;
-      padding: 78px 0 70px;
-      overflow: hidden;
-      background: radial-gradient(circle at 75% 25%, rgba(200, 169, 81, 0.14) 0%, rgba(11, 25, 44, 0.92) 45%, var(--navy-deep) 100%);
-    }
-    #hero-canvas {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      opacity: 0.65;
-    }
-    .hero-grid {
-      position: relative;
-      z-index: 2;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 44px;
-      align-items: center;
-    }
-    .eyebrow {
-      display: inline-block;
-      color: var(--gold-light);
-      font-size: 0.74rem;
-      font-weight: 600;
-      letter-spacing: 1.6px;
-      text-transform: uppercase;
-      margin-bottom: 18px;
-      padding: 6px 14px;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      background: rgba(200, 169, 81, 0.08);
-    }
-    .hero h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2.1rem, 4.5vw, 3.3rem);
-      line-height: 1.14;
-      color: var(--white);
-      margin-bottom: 18px;
-    }
-    .hero p {
-      font-size: 1.04rem;
-      color: #CBD5E1;
-      margin-bottom: 28px;
-      max-width: 580px;
-    }
-    .quick-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 28px;
-    }
-    .pill {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      color: var(--white);
-      padding: 10px 16px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-    .pill:hover {
-      background: var(--gold-soft);
-      border-color: var(--gold);
-      color: var(--gold-light);
-      transform: translateY(-2px);
-    }
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 14px 22px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      text-decoration: none;
-      border: none;
-      cursor: pointer;
-      transition: transform 0.2s, background 0.2s;
-    }
-    .btn:hover { transform: translateY(-2px); }
-    .btn-primary {
-      background: var(--gold);
-      color: var(--navy-deep);
-    }
-    .btn-primary:hover { background: var(--gold-light); }
-    .btn-outline {
-      background: transparent;
-      color: var(--white);
-      border: 1px solid rgba(255, 255, 255, 0.3);
-    }
-    .btn-outline:hover { border-color: var(--gold); color: var(--gold-light); }
-
-    .btn-ig {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 11px 18px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 0.88rem;
-      text-decoration: none;
-      color: #FFFFFF;
-      background: linear-gradient(135deg, #833AB4, #FD1D1D 55%, #F77737);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      transition: transform 0.2s, opacity 0.2s;
-    }
-    .btn-ig:hover {
-      transform: translateY(-2px);
-      opacity: 0.95;
-    }
-
-    /* Hero Glass Card + Video Slot */
-    .hero-card {
-      background: rgba(15, 32, 56, 0.72);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 20px;
-      backdrop-filter: blur(12px);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
-    }
-    .video-box {
-      position: relative;
-      border-radius: 14px;
-      overflow: hidden;
-      border: 1px solid rgba(200, 169, 81, 0.35);
-      background: linear-gradient(135deg, #0B192C 0%, #162B4D 100%);
-      aspect-ratio: 16 / 10;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      margin-bottom: 16px;
-    }
-    .video-box video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .video-fallback {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-      background: radial-gradient(circle, rgba(200, 169, 81, 0.14), rgba(6, 13, 23, 0.92));
-      pointer-events: none;
-    }
-    .play-dot {
-      width: 48px;
-      height: 48px;
-      border-radius: 50%;
-      border: 1.5px solid var(--gold);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--gold);
-      font-size: 1.1rem;
-      margin-bottom: 10px;
-      background: rgba(200, 169, 81, 0.12);
-    }
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-    }
-    .stat-box {
-      background: rgba(6, 13, 23, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 12px;
-      padding: 12px;
+      background: linear-gradient(135deg, var(--navy-dark), var(--navy));
+      color: #fff;
+      padding: 40px 20px;
       text-align: center;
     }
-    .stat-box strong {
-      display: block;
-      font-size: 1.25rem;
-      color: var(--gold-light);
-      line-height: 1.2;
-    }
-    .stat-box span {
-      font-size: 0.74rem;
-      color: var(--text-muted);
-    }
-
-    /* Sections */
-    section {
-      padding: 78px 0;
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
-    }
-    .section-head {
-      max-width: 680px;
-      margin-bottom: 42px;
-    }
-    .section-label {
-      color: var(--gold);
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 1.6px;
-      text-transform: uppercase;
-      display: block;
-      margin-bottom: 8px;
-    }
-    .section-head h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.8rem, 3.2vw, 2.4rem);
-      color: var(--white);
-      line-height: 1.2;
-      margin-bottom: 10px;
-    }
-    .section-head p { color: var(--text-muted); font-size: 0.98rem; }
-
-    /* Solution Cards */
-    .cards-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
-      gap: 20px;
-    }
-    .sol-card {
-      position: relative;
-      background: var(--navy-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
-      overflow: hidden;
-      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
-    }
-    .sol-card:hover {
-      transform: translateY(-5px);
-      border-color: var(--gold);
-      box-shadow: 0 18px 36px rgba(200, 169, 81, 0.14);
-    }
-    .sol-card::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: -100%;
-      width: 60%;
-      height: 100%;
-      background: linear-gradient(120deg, transparent, rgba(200, 169, 81, 0.14), transparent);
-      transition: left 0.6s;
-    }
-    .sol-card:hover::before { left: 130%; }
-    .badge {
+    header .badge {
       display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: var(--navy-deep);
-      background: var(--gold);
-      padding: 4px 10px;
-      border-radius: 6px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
       margin-bottom: 14px;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
     }
-    .sol-card h3 { font-size: 1.2rem; color: var(--white); margin-bottom: 8px; }
-    .sol-card p { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px; }
-    .sol-card ul { list-style: none; font-size: 0.85rem; margin-bottom: 20px; }
-    .sol-card ul li { margin-bottom: 6px; color: #CBD5E1; }
-    .sol-card ul li::before { content: "✓ "; color: var(--gold); font-weight: 700; }
-
-    /* Simulator */
-    .sim-wrapper {
-      background: var(--navy-mid);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 34px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
-    }
-    .sim-groups {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-      margin-bottom: 24px;
-    }
-    .group-panel {
-      background: rgba(6, 13, 23, 0.45);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 14px;
-      padding: 14px;
-    }
-    .group-title {
-      font-size: 0.74rem;
-      text-transform: uppercase;
-      letter-spacing: 1.2px;
-      color: var(--gold-light);
-      font-weight: 700;
-      margin-bottom: 10px;
-      display: block;
-    }
-    .group-btns {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 8px;
-    }
-    .sim-tab {
-      background: rgba(255, 255, 255, 0.05);
-      color: #CBD5E1;
-      border: 1px solid transparent;
-      padding: 11px 12px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.85rem;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-    .sim-tab:hover { border-color: var(--gold); }
-    .sim-tab.active {
+    header h1 { font-size: 28px; margin-bottom: 8px; }
+    header p { color: #d5dde6; max-width: 620px; margin: 0 auto 20px; font-size: 15px; }
+    .cta {
+      display: inline-block;
       background: var(--gold);
-      color: var(--navy-deep);
+      color: var(--navy-dark);
+      font-weight: 700;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 8px;
     }
-    .sim-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 1fr;
-      gap: 32px;
-      align-items: center;
-    }
-    .stage-visual {
-      background: radial-gradient(circle at center, rgba(200, 169, 81, 0.16), rgba(6, 13, 23, 0.92));
+    main { max-width: 920px; margin: 28px auto; padding: 0 16px 48px; }
+    section {
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 20px;
+      border-radius: 12px;
+      padding: 24px;
       margin-bottom: 20px;
-      min-height: 170px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      overflow: hidden;
     }
-    .stage-visual svg {
-      width: 100%;
-      max-width: 260px;
-      height: 115px;
-    }
-    .stage-caption {
-      font-size: 0.82rem;
-      color: var(--gold-light);
-      margin-top: 8px;
+    h2 { font-size: 20px; color: var(--navy); margin-bottom: 12px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .tab {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      padding: 9px 14px;
+      border-radius: 8px;
       font-weight: 600;
+      cursor: pointer;
     }
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-5px); }
+    .tab.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
     }
-    @keyframes pulseGlow {
-      0%, 100% { opacity: 0.55; }
-      50% { opacity: 1; }
-    }
-    .anim-float { animation: floatSlow 3.2s ease-in-out infinite; }
-    .anim-glow { animation: pulseGlow 2.2s ease-in-out infinite; }
-
-    .control-group { margin-bottom: 20px; }
-    .control-label {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 8px;
-      font-size: 0.9rem;
-      color: #CBD5E1;
-    }
-    .control-label strong { color: var(--gold-light); font-size: 1.08rem; }
-    input[type="range"] {
+    video {
       width: 100%;
-      accent-color: var(--gold);
-      cursor: pointer;
-    }
-    .toggle-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: rgba(255, 255, 255, 0.05);
-      padding: 13px 16px;
+      max-height: 520px;
       border-radius: 10px;
-      cursor: pointer;
-      gap: 12px;
-      font-size: 0.88rem;
+      background: #000;
     }
-    .toggle-row input { width: 19px; height: 19px; accent-color: var(--gold); cursor: pointer; }
-
+    .video-meta { margin-top: 12px; }
+    .video-meta strong { display: block; font-size: 17px; color: var(--navy); }
+    .video-meta span { color: var(--muted); font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .kpi {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      background: #fafbfd;
+    }
+    .kpi strong { display: block; font-size: 20px; color: var(--navy); }
+    .kpi span { color: var(--muted); font-size: 13px; }
+    .sim-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 14px; }
+    label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 4px; color: var(--navy); }
+    input, select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 15px;
+      background: #fff;
+    }
     .sim-result {
-      background: var(--navy-deep);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 26px;
-      text-align: center;
-    }
-    .sim-result small {
-      display: block;
-      font-size: 0.76rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-    .sim-value {
-      font-size: clamp(2rem, 4vw, 2.7rem);
-      font-weight: 700;
-      color: var(--gold);
-      margin: 8px 0 4px;
-      line-height: 1.1;
-    }
-    .sim-sub { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 20px; }
-    .btn-wa {
-      background: var(--whatsapp);
-      color: #052814;
-      width: 100%;
-      padding: 14px;
+      background: var(--navy);
+      color: #fff;
+      padding: 16px;
       border-radius: 10px;
-      font-weight: 700;
-      font-size: 0.94rem;
-      text-decoration: none;
-      display: inline-flex;
-      justify-content: center;
-      align-items: center;
-      transition: transform 0.2s;
-    }
-    .btn-wa:hover { transform: translateY(-2px); }
-    .disclaimer {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      margin-top: 12px;
-      line-height: 1.4;
-    }
-
-    /* Galeria de Vídeos com Abas */
-    .videos-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 22px;
-    }
-    .v-tab {
-      background: rgba(255, 255, 255, 0.05);
-      color: #CBD5E1;
-      border: 1px solid rgba(200, 169, 81, 0.25);
-      padding: 10px 16px;
-      border-radius: 999px;
-      font-size: 0.84rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-    .v-tab:hover { border-color: var(--gold); color: var(--gold-light); }
-    .v-tab.active {
-      background: var(--gold);
-      color: var(--navy-deep);
-      border-color: var(--gold);
-    }
-    .video-stage-card {
-      background: var(--navy-card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 18px;
-      max-width: 820px;
-    }
-    .video-stage-player {
-      position: relative;
-      border-radius: 12px;
-      overflow: hidden;
-      background: var(--navy-deep);
-      aspect-ratio: 16 / 9;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 16px;
-    }
-    .video-stage-player video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .video-stage-footer {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-    }
-    .video-stage-info h3 {
-      color: var(--white);
-      font-size: 1.12rem;
-      margin-bottom: 4px;
-    }
-    .video-stage-info p {
-      color: var(--text-muted);
-      font-size: 0.88rem;
-    }
-
-    /* História */
-    .story-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 32px;
-      align-items: center;
-    }
-    .story-card {
-      background: var(--navy-card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px;
-    }
-    .story-card p { margin-bottom: 14px; color: #CBD5E1; font-size: 0.98rem; }
-
-    /* FAQ */
-    .faq-list { max-width: 780px; }
-    details {
-      background: var(--navy-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      margin-bottom: 12px;
-    }
-    summary {
-      padding: 18px 20px;
-      font-weight: 600;
-      color: var(--white);
-      cursor: pointer;
-      list-style: none;
       display: flex;
       justify-content: space-between;
       align-items: center;
-    }
-    summary::after { content: "+"; color: var(--gold); font-size: 1.3rem; }
-    details[open] summary::after { content: "−"; }
-    details p { padding: 0 20px 18px; color: var(--text-muted); font-size: 0.92rem; }
-
-    /* Footer */
-    footer {
-      background: #040910;
-      border-top: 1px solid var(--border);
-      padding: 46px 0 28px;
-      font-size: 0.86rem;
-      color: var(--text-muted);
-    }
-    .footer-flex {
-      display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 24px;
-      margin-bottom: 24px;
-    }
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
       gap: 12px;
     }
-    .footer-links a {
-      color: var(--gold-light);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    /* Botão flutuante */
-    .wa-float {
-      position: fixed;
-      right: 18px;
-      bottom: 18px;
-      z-index: 99;
-      background: var(--whatsapp);
-      color: #052814;
-      font-weight: 700;
-      font-size: 0.86rem;
-      padding: 13px 18px;
-      border-radius: 999px;
-      text-decoration: none;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
-    }
-
-    @media (max-width: 860px) {
-      nav a:not(.btn-nav) { display: none; }
-      .hero-grid, .sim-groups, .sim-grid, .story-grid { grid-template-columns: 1fr; }
-      .sim-wrapper { padding: 22px 18px; }
-    }
+    .sim-result strong { font-size: 24px; color: var(--gold); }
+    footer { text-align: center; color: var(--muted); font-size: 13px; padding-bottom: 32px; }
   </style>
 </head>
 <body>
-
-  <!-- Header -->
   <header>
-    <div class="container nav-wrap">
-      <a href="#inicio" class="brand">
-        <div class="monogram">HT</div>
-        <div class="brand-text">
-          <strong>Hugo Tiburtino</strong>
-          <span>Assessoria Patrimonial &amp; Consórcios</span>
-        </div>
-      </a>
-      <nav>
-        <a href="#solucoes">Consórcios</a>
-        <a href="#simulador">Simulador</a>
-        <a href="#videos">Vídeos</a>
-        <a href="#sobre">Minha História</a>
-        <a href="https://instagram.com/hugo_tiburtino_" target="_blank" rel="noopener">Instagram</a>
-        <a class="btn-nav" href="https://wa.me/5511910033204?text=Ol%C3%A1%20Hugo%2C%20vim%20pelo%20site%20e%20quero%20planejar%20meu%20cons%C3%B3rcio." target="_blank" rel="noopener">WhatsApp</a>
-      </nav>
-    </div>
+    <div class="badge">Embracon &amp; Consórcio Nacional Volkswagen</div>
+    <h1>Hugo Tiburtino Consórcios</h1>
+    <p>Planejamento patrimonial e conquista de veículos e imóveis com atendimento humano, claro e sem juros abusivos.</p>
+    <a class="cta" href="https://wa.me/5511910033204" target="_blank" rel="noopener">Falar no WhatsApp</a>
   </header>
 
-  <!-- Hero -->
-  <section id="inicio" class="hero">
-    <canvas id="hero-canvas"></canvas>
-    <div class="container hero-grid">
-      <div>
-        <span class="eyebrow">Embracon • Consórcio Nacional Volkswagen</span>
-        <h1>Qual a história que você tem hoje para me contar?</h1>
-        <p>Sua casa, seu carro ou seu caminhão, com plano. Planejamos prazo, parcela e estratégia de contemplação sem juros de financiamento e na língua do povo.</p>
-        <div class="quick-pills">
-          <button type="button" class="pill" onclick="setCategory('veiculo')">Carro (100m)</button>
-          <button type="button" class="pill" onclick="setCategory('pesados')">Pesados (120m)</button>
-          <button type="button" class="pill" onclick="setCategory('imovel')">Imóvel (240m)</button>
-          <button type="button" class="pill" onclick="setCategory('obra')">Obra (240m)</button>
-        </div>
-        <div class="hero-actions">
-          <a href="#simulador" class="btn btn-primary">Simular meu Plano</a>
-          <a href="https://instagram.com/hugo_tiburtino_" target="_blank" rel="noopener" class="btn-ig">Instagram @hugo_tiburtino_</a>
-          <a href="https://wa.me/5511910033204?text=Ol%C3%A1%20Hugo%2C%20vim%20pelo%20site%20e%20quero%20conversar%20sobre%20meu%20plano." target="_blank" rel="noopener" class="btn btn-outline">Falar no WhatsApp</a>
-        </div>
+  <main>
+    <section>
+      <div class="grid">
+        <div class="kpi"><strong>+R$ 10 mi</strong><span>Créditos viabilizados</span></div>
+        <div class="kpi"><strong>+5 anos</strong><span>Experiência comercial</span></div>
+        <div class="kpi"><strong>Até 100 / 240x</strong><span>Veículos e imóveis</span></div>
       </div>
+    </section>
 
-      <div class="hero-card">
-        <div class="video-box">
-          <video controls playsinline preload="metadata" onerror="this.style.display='none'">
-            <source src="1f453f2664ff45c7bf137d072d7287c6.mov" type="video/quicktime" />
-          </video>
-          <div class="video-fallback">
-            <div class="play-dot">▶</div>
-            <strong style="color: #fff; font-size: 0.92rem;">Vídeo de Apresentação HT</strong>
-            <span style="color: #94A3B8; font-size: 0.78rem; margin-top: 4px;">Arquivo: <code>1f453f2664ff45c7bf137d072d7287c6.mov</code></span>
-          </div>
-        </div>
-        <div class="stats-grid">
-          <div class="stat-box"><strong>+R$ 10M</strong><span>em créditos vendidos</span></div>
-          <div class="stat-box"><strong>5 anos</strong><span>de experiência</span></div>
-          <div class="stat-box"><strong>0%</strong><span>juros bancários</span></div>
-          <div class="stat-box"><strong>100%</strong><span>atendimento consultivo</span></div>
-        </div>
+    <section id="videos">
+      <h2>Vídeos</h2>
+      <div class="tabs">
+        <button class="tab active" data-key="apresentacao">Apresentação</button>
+        <button class="tab" data-key="comparativo">Consórcio x Financiamento</button>
+        <button class="tab" data-key="bonequinho">Dica animada</button>
       </div>
-    </div>
-  </section>
-
-  <!-- Soluções -->
-  <section id="solucoes">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-label">Soluções</span>
-        <h2>Escolha o caminho da sua próxima conquista</h2>
-        <p>Quatro frentes de planejamento patrimonial com opções de parcela 50% reduzida em grupos selecionados.</p>
+      <video id="videoPlayer" controls playsinline preload="metadata"></video>
+      <div class="video-meta">
+        <strong id="videoTitle"></strong>
+        <span id="videoDesc"></span>
       </div>
-      <div class="cards-grid">
-        <div class="sol-card">
-          <span class="badge">Até 100 meses</span>
-          <h3>Carros &amp; Utilitários</h3>
-          <p>Compre ou troque de carro novo ou seminovo com poder de negociação à vista.</p>
-          <ul>
-            <li>Parcela 50% reduzida</li>
-            <li>Sem juros de financiamento</li>
-          </ul>
-          <button type="button" class="btn btn-primary" style="width:100%" onclick="setCategory('veiculo')">Simular Carro</button>
-        </div>
-        <div class="sol-card">
-          <span class="badge">Até 120 meses</span>
-          <h3>Veículos Pesados &amp; Frotas</h3>
-          <p>Caminhões, implementos e renovação de frota para quem precisa crescer com caixa protegido.</p>
-          <ul>
-            <li>Prazos até 120 meses</li>
-            <li>Atendimento para PF e PJ</li>
-          </ul>
-          <button type="button" class="btn btn-primary" style="width:100%" onclick="setCategory('pesados')">Simular Pesados</button>
-        </div>
-        <div class="sol-card">
-          <span class="badge">Até 240 meses</span>
-          <h3>Imóveis &amp; Terrenos</h3>
-          <p>Casa, apartamento, terreno ou investimento em renda imobiliária com previsibilidade.</p>
-          <ul>
-            <li>Uso do FGTS conforme regras</li>
-            <li>Parcela 50% reduzida</li>
-          </ul>
-          <button type="button" class="btn btn-primary" style="width:100%" onclick="setCategory('imovel')">Simular Imóvel</button>
-        </div>
-        <div class="sol-card">
-          <span class="badge">Até 240 meses</span>
-          <h3>Obra, Construção &amp; Reforma</h3>
-          <p>Planeje a construção da sua casa ou reforma completa sem depender de juros de obra.</p>
-          <ul>
-            <li>Lote + construção</li>
-            <li>Acompanhamento consultivo</li>
-          </ul>
-          <button type="button" class="btn btn-primary" style="width:100%" onclick="setCategory('obra')">Simular Obra</button>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Simulador -->
-  <section id="simulador">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-label">Simulador Interativo</span>
-        <h2>Automóveis e Imóveis separados para facilitar sua escolha</h2>
-        <p>Selecione o tipo de conquista, ajuste crédito e prazo e já me chame no WhatsApp com o resumo pronto.</p>
-      </div>
-
-      <div class="sim-wrapper">
-        <div class="sim-groups">
-          <div class="group-panel">
-            <span class="group-title">Automóveis &amp; Frota</span>
-            <div class="group-btns">
-              <button type="button" id="tab-veiculo" class="sim-tab active" onclick="setCategory('veiculo')">Carro (100m)</button>
-              <button type="button" id="tab-pesados" class="sim-tab" onclick="setCategory('pesados')">Pesados (120m)</button>
-            </div>
-          </div>
-          <div class="group-panel">
-            <span class="group-title">Imóveis &amp; Patrimônio</span>
-            <div class="group-btns">
-              <button type="button" id="tab-imovel" class="sim-tab" onclick="setCategory('imovel')">Imóvel (240m)</button>
-              <button type="button" id="tab-obra" class="sim-tab" onclick="setCategory('obra')">Obra (240m)</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="sim-grid">
-          <div>
-            <div class="stage-visual">
-              <div id="visual-stage" class="anim-float"></div>
-              <div id="visual-caption" class="stage-caption">Carros &amp; Utilitários • Até 100 meses</div>
-            </div>
-
-            <div class="control-group">
-              <div class="control-label">
-                <span>Valor da carta de crédito</span>
-                <strong id="credit-display">R$ 60.000</strong>
-              </div>
-              <input type="range" id="credit-range" min="30000" max="200000" step="5000" value="60000" oninput="updateSim()" />
-            </div>
-
-            <div class="control-group">
-              <div class="control-label">
-                <span>Prazo em meses</span>
-                <strong id="term-display">80 meses</strong>
-              </div>
-              <input type="range" id="term-range" min="36" max="100" step="2" value="80" oninput="updateSim()" />
-            </div>
-
-            <label class="toggle-row" for="reduced-toggle">
-              <span>Parcela 50% reduzida até a contemplação</span>
-              <input type="checkbox" id="reduced-toggle" onchange="updateSim()" />
-            </label>
-          </div>
-
-          <div class="sim-result">
-            <small id="result-label">Parcela estimada (plano integral)</small>
-            <div class="sim-value" id="installment-display">R$ 750</div>
-            <div class="sim-sub" id="summary-sub">Crédito de R$ 60.000 em 80 meses</div>
-            <a id="sim-wa-btn" href="#" target="_blank" rel="noopener" class="btn-wa">
-              Enviar Simulação ao Hugo no WhatsApp
-            </a>
-            <p class="disclaimer">
-              *Estimativa ilustrativa sem encargos do grupo, sujeita à confirmação de disponibilidade, condições de assembleia e administradora.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Vídeos -->
-  <section id="videos">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-label">Vídeos &amp; Bastidores</span>
-        <h2>Veja como funciona na prática</h2>
-        <p>Escolha uma aba abaixo para assistir aos meus vídeos explicativos, animações e conteúdos rápidos.</p>
-      </div>
-
-      <div class="videos-tabs">
-        <button type="button" class="v-tab active" onclick="showVideo('apresentacao', this)">Apresentação (15s)</button>
-        <button type="button" class="v-tab" onclick="showVideo('trabalho', this)">Como funciona</button>
-        <button type="button" class="v-tab" onclick="showVideo('bonequinho', this)">Dica animada</button>
-        <button type="button" class="v-tab" onclick="showVideo('logo', this)">Marca HT</button>
-      </div>
-
-      <div class="video-stage-card">
-        <div class="video-stage-player">
-          <video id="gallery-video" controls playsinline preload="metadata" onerror="document.getElementById('gallery-fallback').style.display='flex'; this.style.display='none'">
-            <source id="gallery-source" src="1f453f2664ff45c7bf137d072d7287c6.mov" type="video/quicktime" />
-          </video>
-          <div id="gallery-fallback" style="display:none; position:absolute; inset:0; flex-direction:column; align-items:center; justify-content:center; padding:20px; text-align:center; background:radial-gradient(circle, rgba(200,169,81,0.14), rgba(6,13,23,0.94));">
-            <div style="width:46px; height:46px; border-radius:50%; border:1.5px solid #C8A951; display:flex; align-items:center; justify-content:center; color:#C8A951; margin-bottom:10px;">▶</div>
-            <strong style="color:#fff; font-size:0.95rem;">Arquivo ainda não enviado</strong>
-            <span id="fallback-hint" style="color:#94A3B8; font-size:0.8rem; margin-top:4px;">Arquivo: <code>1f453f2664ff45c7bf137d072d7287c6.mov</code></span>
-          </div>
-        </div>
-
-        <div class="video-stage-footer">
-          <div class="video-stage-info">
-            <h3 id="video-title">Apresentação HT (15s)</h3>
-            <p id="video-desc">Um resumo direto de como planejamos prazo, parcela e estratégia de contemplação sem juros de financiamento.</p>
-          </div>
-          <a class="btn-ig" href="https://instagram.com/hugo_tiburtino_" target="_blank" rel="noopener">
-            Ver no Instagram (@hugo_tiburtino_)
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Minha História -->
-  <section id="sobre">
-    <div class="container story-grid">
-      <div class="story-card">
-        <span class="section-label">Minha História</span>
-        <h2 style="font-family:'Playfair Display',serif;font-size:2rem;color:#fff;margin-bottom:14px;">
-          "A gente senta, conversa e planeja sem pressa."
-        </h2>
-        <p>Na <strong>HT — Hugo Tiburtino Assessoria Patrimonial &amp; Consórcios</strong>, o atendimento começa ouvindo a sua história. Antes de falar de carta ou lance, eu entendo o que cabe no seu orçamento hoje e onde você quer chegar.</p>
-        <p>Com base em São Paulo e atendimento online para todo o Brasil, trabalho com <strong>Embracon</strong> e <strong>Consórcio Nacional Volkswagen (CNVW)</strong>, acompanhando você do primeiro planejamento até a contemplação.</p>
-      </div>
-      <div class="story-card" style="text-align:center;">
-        <div class="monogram" style="margin:0 auto 14px;width:68px;height:68px;font-size:1.8rem;">HT</div>
-        <strong style="display:block;color:#fff;font-size:1.15rem;">Hugo Tiburtino</strong>
-        <span style="color:var(--gold-light);font-size:0.82rem;">Assessoria Patrimonial &amp; Consórcios</span>
-        <p style="margin-top:14px;font-size:0.86rem;color:var(--text-muted);">Atendimento consultivo direto comigo pelo WhatsApp e acompanhamento contínuo.</p>
-        <div style="margin-top:16px;">
-          <a class="btn-ig" href="https://instagram.com/hugo_tiburtino_" target="_blank" rel="noopener">Instagram @hugo_tiburtino_</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="duvidas">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-label">Dúvidas frequentes</span>
-        <h2>Entenda sem complicação</h2>
-      </div>
-      <div class="faq-list">
-        <details>
-          <summary>Como funciona a parcela 50% reduzida?</summary>
-          <p>Em grupos selecionados, você paga metade da parcela mensal até ser contemplado, aliviando o orçamento enquanto já concorre nas assembleias mensais.</p>
-        </details>
-        <details>
-          <summary>Preciso pagar juros como no financiamento?</summary>
-          <p>Não há juros compostos como no financiamento bancário tradicional. O custo do plano segue apenas os encargos previstos em contrato pela administradora.</p>
-        </details>
-        <details>
-          <summary>Como posso ser contemplado?</summary>
-          <p>Por sorteio nas assembleias mensais ou ofertando lance (recursos próprios, lance embutido ou FGTS em imóveis, conforme regras do grupo).</p>
-        </details>
-        <details>
-          <summary>Quais administradoras você representa?</summary>
-          <p>Trabalho com planos da <strong>Embracon</strong> e do <strong>Consórcio Nacional Volkswagen (CNVW)</strong>.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      <div class="footer-flex">
+    <section id="simulador">
+      <h2>Simulador orientativo</h2>
+      <div class="sim-row">
         <div>
-          <strong style="color:#fff;font-size:1rem;">HT — Hugo Tiburtino Assessoria Patrimonial &amp; Consórcios</strong>
-          <p style="margin-top:6px;">Embracon &amp; Consórcio Nacional Volkswagen (CNVW)</p>
+          <label for="categoria">Categoria</label>
+          <select id="categoria">
+            <option value="100">Veículos (até 100 meses)</option>
+            <option value="240">Imóveis (até 240 meses)</option>
+          </select>
         </div>
-        <div class="footer-links">
-          <a href="https://wa.me/5511910033204" target="_blank" rel="noopener">WhatsApp: +55 11 91003-3204</a>
-          <a class="btn-ig" href="https://instagram.com/hugo_tiburtino_" target="_blank" rel="noopener">Instagram: @hugo_tiburtino_</a>
+        <div>
+          <label for="credito">Crédito desejado (R$)</label>
+          <input id="credito" type="number" min="20000" step="5000" value="70000" />
         </div>
       </div>
-      <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:16px;font-size:0.78rem;">
-        © 2026–2027 HT Assessoria Patrimonial &amp; Consórcios. Todos os direitos reservados.
+      <div class="sim-result">
+        <div>
+          <span>Parcela reduzida estimada (50%)</span>
+          <strong id="parcelaEstimada">R$ 0,00</strong>
+        </div>
+        <a class="cta" href="https://wa.me/5511910033204?text=Ol%C3%A1%20Hugo%2C%20quero%20simular%20meu%20cons%C3%B3rcio." target="_blank" rel="noopener">Receber tabela</a>
       </div>
-    </div>
+    </section>
+  </main>
+
+  <footer>
+    HT — Hugo Tiburtino Assessoria Patrimonial &amp; Consórcios · @hugo_tiburtino_
   </footer>
 
-  <a class="wa-float" href="https://wa.me/5511910033204?text=Ol%C3%A1%20Hugo%2C%20vim%20pelo%20site%20e%20quero%20tirar%20uma%20d%C3%BAvida%20sobre%20cons%C3%B3rcio." target="_blank" rel="noopener">
-    WhatsApp
-  </a>
-
   <script>
-    // Animação sutil em Canvas na capa
-    const canvas = document.getElementById('hero-canvas');
-    const ctx = canvas.getContext('2d');
-    let nodes = [];
-
-    function resizeCanvas() {
-      canvas.width = canvas.offsetWidth;
-      canvas.height = canvas.offsetHeight;
-      nodes = Array.from({ length: 38 }, () => ({
-        x: Math.random() * canvas.width,
-        y: Math.random() * canvas.height,
-        vx: (Math.random() - 0.5) * 0.45,
-        vy: (Math.random() - 0.5) * 0.45,
-        r: Math.random() * 2 + 1
-      }));
-    }
-
-    function drawCanvas() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      for (let i = 0; i < nodes.length; i++) {
-        const a = nodes[i];
-        a.x += a.vx; a.y += a.vy;
-        if (a.x < 0 || a.x > canvas.width) a.vx *= -1;
-        if (a.y < 0 || a.y > canvas.height) a.vy *= -1;
-
-        ctx.beginPath();
-        ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(200, 169, 81, 0.75)';
-        ctx.fill();
-
-        for (let j = i + 1; j < nodes.length; j++) {
-          const b = nodes[j];
-          const dist = Math.hypot(a.x - b.x, a.y - b.y);
-          if (dist < 130) {
-            ctx.beginPath();
-            ctx.moveTo(a.x, a.y);
-            ctx.lineTo(b.x, b.y);
-            ctx.strokeStyle = `rgba(200, 169, 81, ${0.18 * (1 - dist / 130)})`;
-            ctx.lineWidth = 1;
-            ctx.stroke();
-          }
-        }
-      }
-      requestAnimationFrame(drawCanvas);
-    }
-
-    window.addEventListener('resize', resizeCanvas);
-    resizeCanvas();
-    drawCanvas();
-
-    // Simulador
-    let currentCategory = 'veiculo';
-
-    const visuals = {
-      veiculo: {
-        caption: 'Carros & Utilitários • Até 100 meses',
-        svg: `<svg viewBox="0 0 240 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M25 68 H215" stroke="rgba(200,169,81,0.35)" stroke-width="2" stroke-linecap="round"/>
-          <path d="M48 62 L64 38 C68 32 74 30 82 30 H148 C156 30 163 33 168 39 L188 54 L204 56 C209 57 212 60 212 64 V68 H40 V62 Z" fill="#112240" stroke="#C8A951" stroke-width="2.5"/>
-          <circle cx="74" cy="68" r="11" fill="#060D17" stroke="#E6CA78" stroke-width="3"/>
-          <circle cx="176" cy="68" r="11" fill="#060D17" stroke="#E6CA78" stroke-width="3"/>
-          <circle class="anim-glow" cx="206" cy="59" r="4" fill="#E6CA78"/>
-        </svg>`
-      },
-      pesados: {
-        caption: 'Veículos Pesados & Frotas • Até 120 meses',
-        svg: `<svg viewBox="0 0 240 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M20 72 H220" stroke="rgba(200,169,81,0.35)" stroke-width="2" stroke-linecap="round"/>
-          <rect x="30" y="26" width="118" height="40" rx="4" fill="#112240" stroke="#C8A951" stroke-width="2.5"/>
-          <path d="M150 38 H186 L204 54 V66 H150 V38 Z" fill="#112240" stroke="#C8A951" stroke-width="2.5"/>
-          <circle cx="62" cy="70" r="10" fill="#060D17" stroke="#E6CA78" stroke-width="3"/>
-          <circle cx="122" cy="70" r="10" fill="#060D17" stroke="#E6CA78" stroke-width="3"/>
-          <circle cx="182" cy="70" r="10" fill="#060D17" stroke="#E6CA78" stroke-width="3"/>
-          <circle class="anim-glow" cx="200" cy="60" r="3.5" fill="#E6CA78"/>
-        </svg>`
-      },
-      imovel: {
-        caption: 'Imóveis & Terrenos • Até 240 meses',
-        svg: `<svg viewBox="0 0 240 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M40 78 H200" stroke="rgba(200,169,81,0.35)" stroke-width="2"/>
-          <path d="M58 78 V42 L120 14 L182 42 V78 H58 Z" fill="#112240" stroke="#C8A951" stroke-width="2.5"/>
-          <rect x="106" y="50" width="28" height="28" rx="3" fill="#060D17" stroke="#E6CA78" stroke-width="2"/>
-          <rect class="anim-glow" x="76" y="46" width="18" height="16" rx="2" fill="#E6CA78"/>
-          <rect class="anim-glow" x="146" y="46" width="18" height="16" rx="2" fill="#E6CA78"/>
-        </svg>`
-      },
-      obra: {
-        caption: 'Obra, Construção & Reforma • Até 240 meses',
-        svg: `<svg viewBox="0 0 240 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M30 80 H210" stroke="rgba(200,169,81,0.35)" stroke-width="2"/>
-          <rect x="52" y="34" width="66" height="46" fill="#112240" stroke="#C8A951" stroke-width="2.5"/>
-          <path d="M150 80 V18 H196" stroke="#E6CA78" stroke-width="3" stroke-linecap="round"/>
-          <path class="anim-glow" d="M188 18 V44" stroke="#C8A951" stroke-width="2" stroke-dasharray="4 3"/>
-          <rect x="178" y="44" width="20" height="12" rx="2" fill="#C8A951"/>
-        </svg>`
-      }
-    };
-
-    const config = {
-      veiculo: { name: 'Carro', minC: 30000, maxC: 200000, stepC: 5000, defC: 60000, minT: 36, maxT: 100, stepT: 2, defT: 80 },
-      pesados: { name: 'Veículos Pesados', minC: 150000, maxC: 1500000, stepC: 25000, defC: 400000, minT: 60, maxT: 120, stepT: 6, defT: 100 },
-      imovel:  { name: 'Imóvel', minC: 100000, maxC: 1000000, stepC: 10000, defC: 300000, minT: 60, maxT: 240, stepT: 10, defT: 200 },
-      obra:    { name: 'Obra / Construção', minC: 80000, maxC: 600000, stepC: 10000, defC: 200000, minT: 60, maxT: 240, stepT: 10, defT: 180 }
-    };
-
-    function formatBRL(val) {
-      return val.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
-    }
-
-    function setCategory(cat) {
-      currentCategory = cat;
-      ['veiculo', 'pesados', 'imovel', 'obra'].forEach(c => {
-        document.getElementById('tab-' + c).classList.toggle('active', c === cat);
-      });
-
-      const c = config[cat];
-      const cr = document.getElementById('credit-range');
-      cr.min = c.minC; cr.max = c.maxC; cr.step = c.stepC; cr.value = c.defC;
-      const tr = document.getElementById('term-range');
-      tr.min = c.minT; tr.max = c.maxT; tr.step = c.stepT; tr.value = c.defT;
-
-      document.getElementById('visual-stage').innerHTML = visuals[cat].svg;
-      document.getElementById('visual-caption').textContent = visuals[cat].caption;
-
-      updateSim();
-      document.getElementById('simulador').scrollIntoView({ behavior: 'smooth' });
-    }
-
-    function updateSim() {
-      const credit = Number(document.getElementById('credit-range').value);
-      const term = Number(document.getElementById('term-range').value);
-      const reduced = document.getElementById('reduced-toggle').checked;
-
-      let installment = credit / term;
-      if (reduced) installment *= 0.5;
-
-      document.getElementById('credit-display').textContent = formatBRL(credit);
-      document.getElementById('term-display').textContent = term + ' meses';
-      document.getElementById('installment-display').textContent = formatBRL(Math.round(installment));
-      document.getElementById('result-label').textContent = reduced
-        ? 'Parcela estimada (50% reduzida até contemplar)'
-        : 'Parcela estimada (plano integral)';
-      document.getElementById('summary-sub').textContent =
-        `Crédito de ${formatBRL(credit)} em ${term} meses`;
-
-      const msg = `Olá Hugo! Simulei no site uma carta de ${formatBRL(credit)} em ${term} meses para ${config[currentCategory].name}${reduced ? ' (com parcela 50% reduzida)' : ''}. Como funciona o lance?`;
-      document.getElementById('sim-wa-btn').href =
-        'https://wa.me/5511910033204?text=' + encodeURIComponent(msg);
-    }
-
-    // Galeria de Vídeos com Abas
     const videosData = {
       apresentacao: {
-        src: '1f453f2664ff45c7bf137d072d7287c6.mov',
-        type: 'video/quicktime',
-        title: 'Apresentação HT (15s)',
-        desc: 'Um resumo direto de como planejamos prazo, parcela e estratégia de contemplação sem juros de financiamento.'
+        src: "1f453f2664ff45c7bf137d072d7287c6.mov",
+        type: "video/quicktime",
+        title: "Apresentação",
+        desc: "Como funciona a consultoria HT para tirar planos do papel com segurança."
       },
-      trabalho: {
-        src: '630aca0c-c180-434a-baa3-1376271d23bb.mov',
-        type: 'video/quicktime',
-        title: 'Como funciona o meu trabalho',
-        desc: 'Explicação olho no olho sobre o atendimento consultivo e como escolhemos o melhor grupo para o seu bolso.'
+      comparativo: {
+        src: "630aca0c-c180-434a-baa3-1376271d23bb.mov",
+        type: "video/quicktime",
+        title: "Consórcio x Financiamento",
+        desc: "Diferença prática no bolso de quem planeja médio e longo prazo."
       },
       bonequinho: {
-        src: 'authenticated_video_40bcd94115453606b3fddc3444971d60575cc6ca9d0785cf5eee0eb71e04c2c9.mp4',
-        type: 'video/mp4',
-        title: 'Dica animada',
-        desc: 'Conteúdo rápido e direto na língua do povo para entender o consórcio sem complicação.'
-      },
-      logo: {
-        src: 'authenticated_video_40bcd94115453606b3fddc3444971d60575cc6ca9d0785cf5eee0eb71e04c2c9.mp4',
-        type: 'video/mp4',
-        title: 'Marca HT — Assessoria Patrimonial',
-        desc: 'Identidade visual oficial representando Embracon e Consórcio Nacional Volkswagen (CNVW).'
+        src: "authenticated_video_40bcd94115453606b3fddc3444971d60575cc6ca9d0785cf5eee0eb71e04c2c9.mp4",
+        type: "video/mp4",
+        title: "Dica animada",
+        desc: "Conteúdo rápido e direto na língua do povo para entender o consórcio sem complicação."
       }
     };
 
-    function showVideo(key, btn) {
-      const data = videosData[key];
-      if (!data) return;
+    const player = document.getElementById("videoPlayer");
+    const titleEl = document.getElementById("videoTitle");
+    const descEl = document.getElementById("videoDesc");
+    const tabs = document.querySelectorAll(".tab");
 
-      document.querySelectorAll('.v-tab').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      const videoEl = document.getElementById('gallery-video');
-      const sourceEl = document.getElementById('gallery-source');
-      const fallbackEl = document.getElementById('gallery-fallback');
-
-      document.getElementById('video-title').textContent = data.title;
-      document.getElementById('video-desc').textContent = data.desc;
-      document.getElementById('fallback-hint').innerHTML = `Arquivo: <code>${data.src}</code>`;
-
-      fallbackEl.style.display = 'none';
-      videoEl.style.display = 'block';
-      sourceEl.type = data.type;
-      sourceEl.src = data.src;
-      videoEl.load();
+    function loadVideo(key) {
+      const item = videosData[key];
+      if (!item) return;
+      player.pause();
+      player.innerHTML = `<source src="${item.src}" type="${item.type}">`;
+      player.load();
+      titleEl.textContent = item.title;
+      descEl.textContent = item.desc;
+      tabs.forEach((btn) => btn.classList.toggle("active", btn.dataset.key === key));
     }
 
-    document.getElementById('visual-stage').innerHTML = visuals.veiculo.svg;
-    updateSim();
+    tabs.forEach((btn) => btn.addEventListener("click", () => loadVideo(btn.dataset.key)));
+    loadVideo("apresentacao");
+
+    const catEl = document.getElementById("categoria");
+    const credEl = document.getElementById("credito");
+    const parcEl = document.getElementById("parcelaEstimada");
+
+    function calcSim() {
+      const meses = Number(catEl.value) || 100;
+      const credito = Math.max(0, Number(credEl.value) || 0);
+      const base = (credito * 1.15) / meses;
+      const reduzida = base * 0.5;
+      parcEl.textContent = reduzida.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+    }
+
+    catEl.addEventListener("change", calcSim);
+    credEl.addEventListener("input", calcSim);
+    calcSim();
   </script>
 </body>
 </html>
-
