@@ -57,9 +57,10 @@
 </head>
 <body class="bg-[#060D17] text-[#F8FAFC]">
   <div id="ht-logo-splash" style="position:fixed;inset:0;z-index:9999;background:#060D17;display:flex;align-items:center;justify-content:center;transition:opacity .45s ease;">
+    <button type="button" id="ht-splash-som-btn" onclick="ativarSomSplashHT()" style="position:absolute;top:18px;left:18px;z-index:2;padding:8px 14px;border-radius:999px;background:#0B192C;border:1px solid #C8A951;color:#E5C158;font-weight:700;font-size:13px;cursor:pointer;">Ativar som</button>
     <button type="button" onclick="fecharSplashHT()" style="position:absolute;top:18px;right:18px;z-index:2;padding:8px 14px;border-radius:999px;background:#0B192C;border:1px solid #C8A951;color:#E5C158;font-weight:700;font-size:13px;cursor:pointer;">Pular</button>
     <video id="ht-logo-video" autoplay muted playsinline preload="metadata" style="max-width:100%;max-height:100%;object-fit:contain;">
-      <source src="authenticated_video_40bcd94115453606b3fddc3444971d60575cc6ca9d0785cf5eee0eb71e04c2c9.mp4" type="video/mp4" />
+      <source src="logo-ht.mp4" type="video/mp4" />
     </video>
   </div>
   <header class="sticky top-0 z-50 bg-[#060D17]/90 backdrop-blur-md border-b border-[#C8A951]/25">
@@ -183,6 +184,7 @@
       <button type="button" onclick="openWaModal('Olá Hugo! Vim pelo rodapé do site HT.')" class="text-[#25D366] font-bold cursor-pointer text-left sm:text-right">WhatsApp: +55 11 91003-3204</button>
     </div>
   </footer>
+  <a href="https://instagram.com/hugo_tiburtino_" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram @hugo_tiburtino_" class="fixed bottom-20 right-5 z-40 px-4 py-2.5 rounded-full bg-gradient-to-r from-[#833AB4] via-[#E1306C] to-[#F77737] text-white font-extrabold text-sm shadow-2xl hover:scale-105 active:scale-95 transition flex items-center gap-2"><span>Instagram</span></a>
   <button type="button" onclick="openWaModal('Olá Hugo! Vim pelo botão do WhatsApp no site HT e quero conversar sobre consórcios.')" class="fixed bottom-5 right-5 z-40 px-4 py-3 rounded-full bg-[#25D366] text-[#052411] font-extrabold text-sm shadow-2xl flex items-center gap-2 cursor-pointer"><span>WhatsApp</span></button>
   <div id="wa-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75">
     <div class="w-full max-w-md bg-[#0B192C] border border-[#C8A951]/45 rounded-3xl p-6">
@@ -197,7 +199,15 @@
       const splash = document.getElementById("ht-logo-splash"), vid = document.getElementById("ht-logo-video");
       if (!splash || !vid) return;
       window.fecharSplashHT = function () { splash.style.opacity = "0"; setTimeout(() => splash.remove(), 450); };
-      vid.addEventListener("ended", window.fecharSplashHT); setTimeout(window.fecharSplashHT, 6000);
+      window.ativarSomSplashHT = function () {
+        const btn = document.getElementById("ht-splash-som-btn");
+        if (!btn) return;
+        vid.muted = !vid.muted;
+        if (!vid.muted) vid.play();
+        btn.textContent = vid.muted ? "Ativar som" : "Sem som";
+      };
+      vid.addEventListener("ended", window.fecharSplashHT);
+      setTimeout(window.fecharSplashHT, 6000);
     })();
     const HT_VIDEOS = {
       v1: { src: "1f453f2664ff45c7bf137d072d7287c6.mov", type: "video/quicktime" },
@@ -272,4 +282,6 @@
   </script>
 </body>
 </html>
+
+  
 
